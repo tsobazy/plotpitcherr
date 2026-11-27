@@ -13,7 +13,7 @@ The package expects raw TrackMan data, so there is no setup step.
 ## Install
 
 ``` r
-remotes::install_github("tsobazy/plotpitcherr-r")
+remotes::install_github("tsobazy/plotpitcherr")
 ```
 
 ## Use

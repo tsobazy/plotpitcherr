@@ -1,0 +1,21 @@
+Package: plotpitcherr
+Title: Tools for College Baseball Analytics
+Version: 0.0.0.9000
+Authors@R: 
+    person("Taiga", "Sobajima", , "tsobazy@gmail.com", role = c("aut", "cre"))
+Description: Consists of functions used day to day for college baseball analysis. Prevents you from writing the code over and over.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: 
+    ggplot2,
+    MASS,
+    rlang,
+    utils
+VignetteBuilder: knitr
